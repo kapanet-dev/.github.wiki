@@ -1,1 +1,12 @@
-Welcome to the .github wiki!
+# .github
+
+## 공통 변경과 이용 안내
+
+저장소 간 변경은 [공통 관리 기준](https://github.com/kapanet-dev/.github/blob/main/CONVENTIONS.md)에 따라 연동 코드, 데이터 카드, 홈페이지와 예제에 미치는 영향을 확인합니다. 소스 병합과 실제 공개 판본의 갱신 시점을 구분하세요.
+
+## 어디서 시작하나요?
+
+- [이용 안내](https://kapanet-dev.github.io/)에서 기출문제와 도구별 사용 방법을 확인하세요.
+- [1차](https://huggingface.co/datasets/kapanet-dev/kapa-exam-1st)와 [2차](https://huggingface.co/datasets/kapanet-dev/kapa-exam-2nd) 기출은 출제 당시 원문과 개정 검토를 구분합니다. 현행 통계 분류를 적용해도 원문이나 정답이 자동으로 바뀌지는 않습니다.
+- [시장 자료 읽기](https://github.com/kapanet-dev/kapa_runtime/wiki)에서 실거래 관측본과 지역별 수록 범위를 확인하세요.
+- [MCP 연결 안내](https://github.com/kapanet-dev/kapa_mcp/wiki)에서 설치 이전과 연결 오류를 확인하세요.
